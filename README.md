@@ -28,7 +28,7 @@ Tauro Server se muestra junto al reloj de Windows. Si no aparece, vaya al menú 
 
 Al abrir el programa, veremos una pantalla como esta:
 
-**[Espacio para imagen de Tauro Server]**
+![Ventana de configuración de Tauro Server](images/tauroserver-es.png)
 
 ### 2. Seleccionar la base de datos
 
@@ -43,6 +43,8 @@ Se recomienda copiar o mover previamente la base de datos a una carpeta sencilla
 A continuación, utilice el botón **Buscar** de Tauro Server para seleccionar el archivo de la base de datos.
 
 ### 3. Configurar la contraseña
+
+![Ventana conexión de Kardex Tauro](images/web-conex-es.png)
 
 Tauro Server permite establecer una contraseña para las conexiones.
 
