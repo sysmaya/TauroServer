@@ -28,7 +28,7 @@ Tauro Server se muestra junto al reloj de Windows. Si no aparece, vaya al menú 
 
 Al abrir el programa, veremos una pantalla como esta:
 
-**[Espacio para imagen de Tauro Server]**
+![Ventana de configuración de Tauro Server](images/tauroserver-es.png)
 
 ### 2. Seleccionar la base de datos
 
