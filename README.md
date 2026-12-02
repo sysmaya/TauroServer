@@ -108,3 +108,6 @@ La dirección IP utilizada por los equipos clientes debe corresponder al equipo 
 
 El acceso desde otras redes o a través de Internet requiere una configuración adicional y medidas de seguridad apropiadas.
 
+Más información sobre el programa de inventarios Kardex Tauro:
+
+https://kardex-tauro.muisca.co/
