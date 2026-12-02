@@ -44,7 +44,7 @@ A continuación, utilice el botón **Buscar** de Tauro Server para seleccionar e
 
 ### 3. Configurar la contraseña
 
-![Ventana conexión de Kardex Tauro](images/web-conex-en.png)
+![Ventana conexión de Kardex Tauro](images/web-conex-es.png)
 
 Tauro Server permite establecer una contraseña para las conexiones.
 
